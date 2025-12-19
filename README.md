@@ -3,8 +3,7 @@ Employee Performance Management – REST
 API
 Project Overview
 This Spring Boot REST API application allows retrieval and filtering of employee performance data.
-It was built as part of a Senior Full■Stack Engineer assignment and follows a clean layered
-architecture, industry standards and production■ready coding practices.
+
 
 Features
 1. Get Employees with Filters
